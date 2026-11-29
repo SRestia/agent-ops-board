@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Ops Board</title>
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<header>
+  <h1>Agent Ops Board</h1>
+  <span id="overall" class="pill">-</span>
+  <span id="updated" class="muted"></span>
+  <nav>
+    <button data-tab="agents" class="active">Agents</button>
+    <button data-tab="tasks">Tasks</button>
+  </nav>
+</header>
+<main>
+  <section id="agents" class="tab active">
+    <div id="alerts"></div>
+    <div id="stats" class="stats"></div>
+    <h2>Running and recent</h2>
+    <ul id="tree" class="tree"></ul>
+  </section>
+  <section id="tasks" class="tab">
+    <p class="muted">Drag a card between columns to change its horizon; change status from the menu. Every change is
+      logged to changes.jsonl. Items in the inbox were proposed by an agent and wait for your approval.</p>
+    <div id="columns" class="columns"></div>
+    <p id="msg" class="muted"></p>
+  </section>
+</main>
+<script src="board.js"></script>
+</body>
+</html>

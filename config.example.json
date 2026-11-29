@@ -1,0 +1,23 @@
+{
+  "_comment": "Copy to config.json (git-ignored) and edit. Relative paths are taken from this file's folder.",
+  "board_dir": "./var/board",
+  "registry_file": "./var/agent_registry.jsonl",
+  "jobs_dirs": ["./var/jobs"],
+  "heartbeat_file": "./var/last_selfcheck.txt",
+  "port": 8787,
+  "every_s": 5,
+  "thresholds": {
+    "job_quiet_warn_min": 15, "job_quiet_fail_min": 45,
+    "agent_long_warn_min": 90, "agent_long_fail_min": 240,
+    "heartbeat_late_min": 40, "finished_keep_h": 24
+  },
+  "daemons": [
+    {"match": "status_board.py", "name": "board collector"}
+  ],
+  "backup": {
+    "src": "~/.claude/projects",
+    "dest_root": "./var/backups",
+    "include_prefixes": [],
+    "exclude_prefixes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "rev": 0,
+ "updated_at": "2026-01-05T09:00:00+00:00",
+ "projects": [{"id": "demo", "name": "Demo project"}],
+ "tasks": [
+  {"id": "de-1", "project": "demo", "parent": null, "title": "Write docs", "desc": "User guide and API reference for the CLI; deliverable: docs/ folder",
+   "horizon": "this_week", "urgency": "high", "importance": "important", "status": "in_progress",
+   "rating": {"urgency": {"by": "user", "at": "2026-01-05T09:00:00+00:00"}, "importance": {"by": "user", "at": "2026-01-05T09:00:00+00:00"}},
+   "assignees": ["writer-agent"], "deps": [], "progress": "", "created_by": "user", "created_at": "2026-01-05T09:00:00+00:00", "history": []},
+  {"id": "de-1-1", "project": "demo", "parent": "de-1", "title": "Draft quick start", "desc": "", "status": "done",
+   "assignees": ["writer-agent"], "deps": [], "progress": "", "created_by": "user", "created_at": "2026-01-05T09:00:00+00:00", "history": []},
+  {"id": "de-1-2", "project": "demo", "parent": "de-1", "title": "API reference", "desc": "", "status": "in_progress",
+   "assignees": ["writer-agent"], "deps": ["de-1-1"], "progress": "", "created_by": "user", "created_at": "2026-01-05T09:00:00+00:00", "history": []},
+  {"id": "de-2", "project": "demo", "parent": null, "title": "Run nightly tests", "desc": "Unit and integration tests every night; deliverable: a green report each morning",
+   "horizon": "this_week", "urgency": "normal", "importance": "important", "status": "todo",
+   "rating": {"urgency": {"by": "user", "at": "2026-01-05T09:00:00+00:00"}, "importance": {"by": "user", "at": "2026-01-05T09:00:00+00:00"}},
+   "assignees": ["test-runner"], "deps": [], "progress": "", "created_by": "user", "created_at": "2026-01-05T09:00:00+00:00", "history": []},
+  {"id": "de-3", "project": "demo", "parent": null, "title": "Refactor config loader", "desc": "One loader for all tools; deliverable: merged change with tests",
+   "horizon": "next_week", "urgency": "low", "importance": "normal", "status": "todo",
+   "rating": {"urgency": {"by": "user", "at": "2026-01-05T09:00:00+00:00"}, "importance": {"by": "user", "at": "2026-01-05T09:00:00+00:00"}},
+   "assignees": [], "deps": [], "progress": "", "created_by": "user", "created_at": "2026-01-05T09:00:00+00:00", "history": []},
+  {"id": "de-4", "project": "demo", "parent": null, "title": "Add a changelog page", "desc": "Proposed by an agent: render changes.jsonl as a page; deliverable: one HTML page",
+   "horizon": "inbox", "suggest": "next_week", "urgency": "normal", "importance": "normal", "status": "proposed",
+   "rating": {"urgency": {"by": "ai", "who": "planner-agent", "why": "nice to have, nothing waits on it", "at": "2026-01-05T09:00:00+00:00"},
+              "importance": {"by": "ai", "who": "planner-agent", "why": "helps review, not core", "at": "2026-01-05T09:00:00+00:00"}},
+   "assignees": [], "deps": [], "progress": "", "created_by": "planner-agent", "created_at": "2026-01-05T09:00:00+00:00", "history": []}
+ ]
+}

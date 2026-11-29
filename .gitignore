@@ -1,0 +1,13 @@
+# local config and runtime data (the demo writes everything under var/)
+config.json
+var/
+*.log
+.env
+.env.*
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
